@@ -134,7 +134,6 @@ int main() {
 ```
 
 
-
 ## OUTPUT
 
 <img width="1969" height="799" alt="df6fc7ab-e2ba-4afd-b96f-ca612d462799" src="https://github.com/user-attachments/assets/e1a3aa82-df74-47a1-8af5-70d8e0ff3e21" />
